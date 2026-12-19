@@ -1,0 +1,22 @@
+name: Suggest a source
+description: A paper, standard or book that supports, corrects or fills in a rule
+title: "[source] "
+labels: [source]
+body:
+  - type: input
+    id: ref
+    attributes: { label: Source, placeholder: "DOI, link, or author, year, title" }
+    validations: { required: true }
+  - type: input
+    id: rule
+    attributes: { label: Which rule or question it helps, placeholder: "e.g. R5, B4, C3, D1" }
+  - type: textarea
+    id: says
+    attributes: { label: What it says, description: "Page, table, number" }
+    validations: { required: true }
+  - type: dropdown
+    id: access
+    attributes: { label: Access, options: [Open access, Paid, Book, Not sure] }
+  - type: textarea
+    id: context
+    attributes: { label: Where in the demo, description: "Filled in by the Feedback button in the demo: page, tree, branch, view, version, screen size. Nothing about you. You may delete it." }

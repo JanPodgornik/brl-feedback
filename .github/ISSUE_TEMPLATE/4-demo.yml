@@ -1,0 +1,23 @@
+name: The demo itself
+description: Display, 3D view, numbers, phone or an idea for the Branch Reduction Lab
+title: "[demo] "
+labels: [demo]
+body:
+  - type: dropdown
+    id: area
+    attributes: { label: Area, options: [Drawing and 3D view, Phone, Numbers and results, Wording, Practice, Mini or lesson, Algorithm tab, Version for tree owners, Something else] }
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes: { label: What you saw or would like }
+    validations: { required: true }
+  - type: dropdown
+    id: rating
+    attributes: { label: "How useful is this part of the demo to you?", description: Optional, options: ["5, very useful", "4", "3", "2", "1, not useful"] }
+  - type: upload
+    id: picture
+    attributes: { label: Picture or video, description: "Optional. The Feedback button can download a picture of the view; drag it here. Please no people, house numbers or clients' trees." }
+    validations: { accept: ".png,.jpg,.jpeg,.gif,.webp,.mp4,.mov" }
+  - type: textarea
+    id: context
+    attributes: { label: Where in the demo, description: "Filled in by the Feedback button in the demo: page, tree, branch, view, version, screen size. Nothing about you. You may delete it." }

@@ -1,0 +1,19 @@
+name: Something does not work
+description: A bug, an error, a page that does not load or a control that does not respond
+title: "[bug] "
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: { label: What happened, description: "And what you expected" }
+    validations: { required: true }
+  - type: input
+    id: device
+    attributes: { label: Device, description: "Filled in by the demo: screen size, touch, system, browser", placeholder: "e.g. 390×844 px, touch, Android, Chrome" }
+  - type: upload
+    id: picture
+    attributes: { label: Picture or video, description: "Optional. The Feedback button can download a picture of the view; drag it here. Please no people, house numbers or clients' trees." }
+    validations: { accept: ".png,.jpg,.jpeg,.gif,.webp,.mp4,.mov" }
+  - type: textarea
+    id: context
+    attributes: { label: Where in the demo, description: "Filled in by the Feedback button in the demo: page, tree, branch, view, version, screen size. Nothing about you. You may delete it." }

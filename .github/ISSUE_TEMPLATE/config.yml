@@ -1,1 +1,5 @@
 blank_issues_enabled: true
+contact_links:
+  - name: Open the demo
+    url: https://test.drevorez.si/brl/
+    about: The Feedback button in the demo fills in where you are.

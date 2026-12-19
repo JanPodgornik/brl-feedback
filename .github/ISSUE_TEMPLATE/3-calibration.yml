@@ -1,6 +1,7 @@
 name: Cut calibration
 description: Your verdicts on the planner's cuts; easiest from the Calibrate part of the Algorithm tab, which fills this in
 title: "[calibration] "
+labels: [calibration]
 body:
   - type: input
     id: tree

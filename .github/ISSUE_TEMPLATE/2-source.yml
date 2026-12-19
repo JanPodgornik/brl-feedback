@@ -1,6 +1,7 @@
 name: Suggest a source
 description: A paper, standard or book that supports, corrects or fills in a rule
 title: "[source] "
+labels: [source]
 body:
   - type: input
     id: ref
@@ -16,3 +17,6 @@ body:
   - type: dropdown
     id: access
     attributes: { label: Access, options: [Open access, Paid, Book, Not sure] }
+  - type: textarea
+    id: context
+    attributes: { label: Where in the demo, description: "Filled in by the Feedback button in the demo: page, tree, branch, view, version, screen size. Nothing about you. You may delete it." }

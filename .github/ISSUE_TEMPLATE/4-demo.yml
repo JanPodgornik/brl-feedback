@@ -1,0 +1,12 @@
+name: The demo itself
+description: Display, 3D view, phone, wording, a bug or an idea for the Branch Reduction Lab
+title: "[demo] "
+body:
+  - type: dropdown
+    id: area
+    attributes: { label: Area, options: [Drawing and 3D view, Phone, Numbers and results, Wording, Lesson or mini, Version for tree owners, Something else] }
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes: { label: What you saw or would like, description: "A screenshot helps. Address of the page and your device, if it is a bug." }
+    validations: { required: true }

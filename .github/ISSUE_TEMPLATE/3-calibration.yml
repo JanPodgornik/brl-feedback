@@ -1,0 +1,17 @@
+name: Cut calibration
+description: Your verdicts on the planner's cuts; easiest from the Calibrate part of the Algorithm tab, which fills this in
+title: "[calibration] "
+body:
+  - type: input
+    id: tree
+    attributes: { label: Tree, placeholder: "e.g. oak-ax02-v211" }
+    validations: { required: true }
+  - type: input
+    id: who
+    attributes: { label: Your experience, placeholder: "e.g. arborist, 15 years, ETW (no names needed)" }
+  - type: textarea
+    id: data
+    attributes: { label: Data, description: "Paste the data from the tab or attach the downloaded file", render: json }
+  - type: textarea
+    id: note
+    attributes: { label: Note on the whole plan }

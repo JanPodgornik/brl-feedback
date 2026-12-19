@@ -1,0 +1,15 @@
+name: Comment on a rule
+description: Question or improve a rule of the pruning algorithm (R1 to R11, S1 to S9) or an open question (B4, C3, D1)
+title: "[comment] "
+body:
+  - type: input
+    id: rule
+    attributes: { label: Rule or question, placeholder: "e.g. R4, S5, B4" }
+    validations: { required: true }
+  - type: textarea
+    id: comment
+    attributes: { label: Your comment }
+    validations: { required: true }
+  - type: textarea
+    id: better
+    attributes: { label: What would be better, description: "A number, a source or your practice" }
